@@ -275,9 +275,9 @@
 #### Recent Activities
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#3453](https://github.com/christianhuth/helm-charts/pull/3453) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
-2. 💪 Opened PR [#3453](https://github.com/christianhuth/helm-charts/pull/3453) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
-3. 🗣 Commented on [#3452](https://github.com/christianhuth/helm-charts/pull/3452#issuecomment-7862591466) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
-4. ℹ️ Labeled PR [#3452](https://github.com/christianhuth/helm-charts/pull/3452) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
-5. 💪 Opened PR [#3452](https://github.com/christianhuth/helm-charts/pull/3452) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
+1. 🗣 Commented on [#3453](https://github.com/christianhuth/helm-charts/pull/3453#issuecomment-7874197629) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
+2. ℹ️ Labeled PR [#3453](https://github.com/christianhuth/helm-charts/pull/3453) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
+3. 💪 Opened PR [#3453](https://github.com/christianhuth/helm-charts/pull/3453) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
+4. 🗣 Commented on [#3452](https://github.com/christianhuth/helm-charts/pull/3452#issuecomment-7862591466) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
+5. ℹ️ Labeled PR [#3452](https://github.com/christianhuth/helm-charts/pull/3452) in [christianhuth/helm-charts](https://github.com/christianhuth/helm-charts)
 <!--END_SECTION:activity-->
